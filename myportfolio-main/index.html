@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- box icons -->
+  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+
+
+</head>
+<body>
+
+    <!-- header section -->
+    <header class="header">
+        <a href="#" class="logo">My Portfolio  <i class="fa-solid fa-code"></i>  </a>
+
+        <i class="bi bi-amd"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- home section design -->
+     <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, Its's Me</h3>
+            <h1>Kavya Muthamma B.M</h1>
+            <h3>And I'm a <span>Data analyst</span></h3>
+            <p>Motivated data science graduate with a strong foundation in Artificial Intelligence and Data Science from 
+Coorg Institute of Technology. Proficient in Python, MongoDB and data visualization tools such as Tableau and Power BI.</p>
+
+            <div class="social-media">
+                <a href="#" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" title="Linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" title="Github"><i class="fa-brands fa-github"></i></a>
+
+            </div>
+            <a href="files/sample.pdf" class="btn" download="">Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <img src="./images/muthamma.jpeg" alt="">
+        </div>
+     </section>
+
+     <!-- about section design -->
+      <section class="about" id="about">
+        <div class="about-img">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>data analyst </h3>
+            <p>I am a dedicated Data Science  graduate with a strong foundation in Artificial Intelligence and Data Science from 
+Coorg Institute of Technology. Proficient in Python, MongoDB and data visualization tools such as Tableau and Power BI. Demonstrated analytical and communication skills through academic projects like music recommendation system, Face Morphing Detection.. Passionate about applying data-driven insights to solve real-world problems
+.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+      </section>
+
+      <!-- skills -->
+       <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skills-box">
+                <i class="fa-solid fa-network-wired"></i>
+                <h3>programming,language</h3>
+                <p>python,C programming(Basic).</p>
+               
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-code-merge"></i>
+                <h3>Data visualization</h3>
+                <p>microsoft Excel,Tableau, power BI, mySQl.</p>
+                
+            </div>
+
+
+            <div class="skills-box">
+                <i class="fa-solid fa-file-code"></i>
+                <h3>Soft Skills</h3>
+                <p>Time management,.leadership ,team management.</p>
+           
+            </div>
+
+        
+        </div>
+        
+       </section>
+
+
+       <section class="portfolio" id="certificates">
+        <h2 class="heading">My <span>Certificates</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/certificate1.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Certificate 1</h4>
+                    <p>I have successfully completed this course here i learnt various datatypes in python variables and their use operators in Python Programming constructs and collections.</p>
+                    <a href="images/certificate1.jpg" target="_blank"><i class="fa-solid fa-eye"></i></a>
+                </div>
+            </div>
+
+
+            <div class="portfolio-box">
+                <img src="images/certificate2.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Certificate 2</h4>
+                    <p>I have successfully completed this course here i learnt how to use raw data,monitor it,and visualize it in a form that will provide rich insights with the help of dashboards.</p>
+                    <a href="images/certificate2.jpg" target="_blank"><i class="fa-solid fa-eye"></i></a>
+                </div>
+            </div>
+
+           <div class="portfolio-box">
+            <img src="images/new certificate2.png" alt="">
+            <div class="portfolio-layer">
+                <h4>Deep Learning With Python</h4>
+                <p>Successfully completed the "Fundamentals of Cryptography" course.Learned core concepts of encryption and decryption techniques.Gained understanding of cryptographic algorithms and security principles.
+Completed the certification in December 2025.</p>
+            </div>
+        </div>
+
+        <div class="portfolio-box">
+            <img src="images/newcertificate1.png" alt="">
+            <div class="portfolio-layer">
+                <h4>Data Visualization</h4>
+                <p>Successfully completed the "Deep Learning With Python" course.Gained knowledge in neural networks and deep learning models.
+Learned model training, evaluation, and real-world applications.Completed the certification in November 2025..</p>
+            </div> 
+       </div>
+
+     <div class="cert-buttons">
+        <button onclick="prevCert()">❮</button>
+        <button onclick="nextCert()">❯</button>
+    </div>
+
+
+           
+        </div>
+       </section>
+
+       <!-- PROJECTS SECTION -->
+<section class="portfolio" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="portfolio-container">
+
+        <div class="portfolio-box" onclick="toggleProject()">
+            <img src="images/face1.png" alt="">
+            <div class="portfolio-layer">
+                <h4>Face Morphing Detection</h4>
+                <p>Click to view details</p>
+            </div>
+        </div>
+
+<div class="portfolio-box" onclick="toggleProject()">
+            <img src="images/face2.png" alt="">
+            <div class="portfolio-layer">
+                <h4>Face Morphing Detection</h4>
+                <p>Click to view details</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Project Details -->
+    <div class="project-details" id="projectDetails">
+        <h3>Face Morphing Detection</h3>
+        <p>
+            Face morphing attacks are becoming a growing challenge for biometric security systems, as they allow unauthorized users to exploit authentication processes by presenting images 
+that combine the features of two or more individuals. This project aims to create an effective and practical solution for detecting such manipulations using a deep learning approach 
+based on the ResNet50 network. The goal is to accurately differentiate real facial images from morphed ones by using the strengths of transfer learning and a large pre-trained 
+dataset. The process begins with preparing the images through resizing, normalization, anddata augmentation to improve the model’s ability to learn and generalize. ResNet50 is 
+selected due to its proven capability in image recognition and feature extraction, and its pre-trained weights on ImageNet help speed up learning while maintaining strong 
+performance. The final layers of the model are adjusted and fine-tuned to focus specifically on identifying morphing characteristics. The model’s performance is evaluated using 
+accuracy, precision, recall, and F1-score, and the results show that the ResNet50-based system is highly effective at recognizing subtle visual differences in symmetry, texture, and 
+facial feature alignment that often result from morphing.
+        </p>
+    </div>
+
+</section>
+
+       <!-- contact form -->
+        <section class="contact" id="contact">
+            <h2 class="heading" >Contact <span>Me!</span></h2>
+
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" name="" id="">
+                    <input type="text" placeholder="Email Address" name="" id="">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" placeholder="Mobile Name" name="" id="">
+                    <input type="text" placeholder="Email Subject" name="" id="">
+                </div>
+
+                <textarea name="" cols="30" rows="10" placeholder="Your message" id=""></textarea>
+
+                <button class="btn">Send </button>
+
+
+            </form>
+        </section>
+
+
+    <script src="js/script.js" ></script>
+</body>
+</html>
